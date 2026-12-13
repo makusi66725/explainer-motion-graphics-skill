@@ -1,0 +1,10 @@
+name: explainer_motion_graphics
+title: Explainer Motion Graphics
+description: Build narrated explainer motion graphics (Remotion) that ship
+  without endless revision rounds. Locked high-fidelity visual spec,
+  object sheet, style-frame approval gate, closed captions from the
+  voice-over script, animation standards, and animated QA. Use when
+  creating or restyling an explainer video, animated essay, or
+  educational motion graphic.
+category: Media
+include_in_prompt: true
